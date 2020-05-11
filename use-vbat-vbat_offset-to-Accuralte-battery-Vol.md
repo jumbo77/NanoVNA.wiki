@@ -16,5 +16,5 @@ ch> vbat
 
 4137 mV
 
-ch>
+ch>save 0
 
