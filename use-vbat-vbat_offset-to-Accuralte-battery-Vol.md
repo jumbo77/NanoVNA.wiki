@@ -16,5 +16,5 @@ ch> vbat
 
 4137 mV
 
-ch>save 0
+ch>saveconfig
 
